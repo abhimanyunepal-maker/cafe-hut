@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafe Hut | Cozy Cafe & Restaurant in Bharatpur</title>
+  <meta name="description" content="Cafe Hut in Gharelu Tole, Bharatpur — Specialty coffee, tea selection, Keema Noodles, Momo Platters, outdoor canopy seating & table reservations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #18130f;
+      --bg-wood: #231b15;
+      --bg-card: #2c221a;
+      --cream: #f7f1e8;
+      --cream-soft: #dfd3c3;
+      --amber: #e89f3c;
+      --amber-glow: rgba(232, 159, 60, 0.35);
+      --forest: #2e5a44;
+      --whatsapp: #25d366;
+      --border: rgba(247, 241, 232, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--cream);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(24, 19, 15, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .logo-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--amber) 0%, #9c5b14 100%);
+      color: var(--bg-dark);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1rem;
+      box-shadow: 0 0 14px var(--amber-glow);
+    }
+
+    .logo-text {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--cream);
+    }
+
+    .logo-text span {
+      color: var(--amber);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--cream-soft);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--amber);
+    }
+
+    .nav-cta {
+      background: var(--amber);
+      color: var(--bg-dark) !important;
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      font-weight: 700 !important;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px var(--amber-glow);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 5.5rem 1.25rem 4.5rem;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(232, 159, 60, 0.16), transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(46, 90, 68, 0.22), transparent 50%),
+        linear-gradient(180deg, #1b1510 0%, var(--bg-dark) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(232, 159, 60, 0.14);
+      border: 1px solid rgba(232, 159, 60, 0.35);
+      color: var(--amber);
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4.5vw, 3.6rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      color: var(--cream);
+    }
+
+    .hero h1 em {
+      color: var(--amber);
+      font-style: italic;
+    }
+
+    .hero p {
+      color: var(--cream-soft);
+      font-size: 1.05rem;
+      max-width: 560px;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      color: var(--bg-dark);
+      padding: 0.85rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 8px 24px var(--amber-glow);
+      transition: transform 0.2s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--cream);
+      border: 1px solid var(--border);
+      padding: 0.85rem 1.5rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: border-color 0.2s;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--amber);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--amber);
+    }
+
+    .stat span {
+      font-size: 0.82rem;
+      color: var(--cream-soft);
+    }
+
+    /* Hero Feature Card (Photo Ready) */
+    .hero-showcase {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.25rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .showcase-img-wrap {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, #2d2118, #1a2d24);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .showcase-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .neon-sign-fallback {
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    .neon-sign-fallback .neon-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 2.3rem;
+      color: #ffd089;
+      text-shadow: 0 0 12px #e89f3c, 0 0 28px #e89f3c;
+    }
+
+    .neon-sign-fallback p {
+      font-size: 0.85rem;
+      color: var(--cream-soft);
+      margin-top: 0.4rem;
+    }
+
+    .showcase-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      color: var(--cream-soft);
+    }
+
+    .open-badge {
+      background: rgba(46, 90, 68, 0.35);
+      border: 1px solid #4ca377;
+      color: #8ce0b5;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    /* Sections General */
+    section {
+      padding: 4.5rem 1.25rem;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 2.8rem;
+    }
+
+    .section-header .eyebrow {
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+      margin-bottom: 0.65rem;
+    }
+
+    .section-header p {
+      color: var(--cream-soft);
+      font-size: 0.96rem;
+    }
+
+    /* Highlights Strip */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .highlight-card {
+      background: var(--bg-wood);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.4rem;
+    }
+
+    .highlight-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.65rem;
+      display: inline-block;
+    }
+
+    .highlight-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.4rem;
+      color: var(--cream);
+    }
+
+    .highlight-card p {
+      font-size: 0.88rem;
+      color: var(--cream-soft);
+    }
+
+    /* Interactive Menu Section */
+    .menu-section {
+      background: var(--bg-wood);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .menu-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .tab-btn {
+      background: var(--bg-card);
+      color: var(--cream-soft);
+      border: 1px solid var(--border);
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background: var(--amber);
+      color: var(--bg-dark);
+      border-color: var(--amber);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .menu-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .menu-item:hover {
+      border-color: rgba(232, 159, 60, 0.5);
+      transform: translateY(-2px);
+    }
+
+    .menu-item-info h4 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--cream);
+      margin-bottom: 0.25rem;
+    }
+
+    .menu-item-info p {
+      font-size: 0.84rem;
+      color: var(--cream-soft);
+    }
+
+    .menu-price-col {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .price-tag {
+      display: block;
+      font-weight: 700;
+      color: var(--amber);
+      font-size: 0.98rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .order-mini-btn {
+      background: rgba(37, 211, 102, 0.14);
+      border: 1px solid rgba(37, 211, 102, 0.4);
+      color: #8ef5b3;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      display: inline-block;
+      transition: background 0.2s;
+    }
+
+    .order-mini-btn:hover {
+      background: var(--whatsapp);
+      color: #0b2414;
+    }
+
+    /* Gallery Section */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .gallery-card {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      aspect-ratio: 4 / 3;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .gallery-label {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 0.85rem 1rem;
+      background: linear-gradient(transparent, rgba(16, 12, 9, 0.92));
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Visit & Contact Section */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      background: var(--bg-wood);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2rem;
+    }
+
+    .info-list {
+      list-style: none;
+      display: grid;
+      gap: 1.1rem;
+      margin: 1.4rem 0 1.8rem;
+    }
+
+    .info-list li {
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      font-size: 0.94rem;
+      color: var(--cream-soft);
+    }
+
+    .info-list strong {
+      color: var(--cream);
+      display: block;
+    }
+
+    .amenity-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .amenity-pills span {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      color: var(--cream-soft);
+    }
+
+    .reservation-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.6rem;
+    }
+
+    .reservation-box h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .reservation-box p {
+      font-size: 0.88rem;
+      color: var(--cream-soft);
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group {
+      margin-bottom: 0.95rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--cream-soft);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 0.72rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-dark);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .btn-whatsapp-full {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #092212;
+      border: none;
+      padding: 0.88rem;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 0.4rem;
+      transition: transform 0.2s;
+    }
+
+    .btn-whatsapp-full:hover {
+      transform: translateY(-1px);
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      background: var(--whatsapp);
+      color: #082010;
+      padding: 0.8rem 1.2rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+      z-index: 99;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.2rem 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--cream-soft);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero-inner,
+      .visit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav ul li:not(:last-child) {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <div class="logo-badge">CH</div>
+        <div class="logo-text">Cafe <span>Hut</span></div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#vibe">Atmosphere</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#visit">Location</a></li>
+          <li><a href="#visit" class="nav-cta">Book a Table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="pill-tag">★ 4.3 Rated • Gharelu Tole, Bharatpur</span>
+        <h1>Warm Lights, Fresh Brews &amp; <em>Authentic Flavors.</em></h1>
+        <p>
+          Step inside Bharatpur’s coziest bamboo-and-wood hideaway. Whether you are catching up over Keema Noodles and Momo Platters or working on your laptop with freshly poured latte art, Cafe Hut feels right at home.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn-primary">Explore Full Menu</a>
+          <a href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20place%20an%20order%20or%20reserve%20a%20table." target="_blank" class="btn-secondary">WhatsApp Order / Inquiry</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>Coffee &amp; Tea</strong>
+            <span>Fresh espresso &amp; herbal blends</span>
+          </div>
+          <div class="stat">
+            <strong>Laptop Friendly</strong>
+            <span>Quiet indoor &amp; canopy seating</span>
+          </div>
+          <div class="stat">
+            <strong>Free Parking</strong>
+            <span>Parking lot &amp; street access</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="showcase-img-wrap">
+          <!-- Replace src with 'cafe-hut-front.jpg' once uploaded to GitHub -->
+          <img src="cafe-hut-front.jpg" alt="Cafe Hut Entrance in Bharatpur" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <div class="neon-sign-fallback" style="display:none;">
+            <div class="neon-title">Cafe Hut</div>
+            <p>Cafe &amp; Restaurant • Gharelu Tole, Bharatpur</p>
+          </div>
+        </div>
+        <div class="showcase-caption">
+          <span>📍 Gharelu Tole, Bharatpur 44207</span>
+          <span class="open-badge">Dine-in &amp; Takeaway</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="vibe">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Why Guests Love Us</span>
+        <h2>Designed for Great Food, Study Sessions &amp; Evening Hangouts</h2>
+        <p>From afternoon coffee breaks to group dinners under our fairy-lit canopy, every corner is built for comfort.</p>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <span class="highlight-icon">☕</span>
+          <h3>Great Coffee &amp; Tea</h3>
+          <p>Hand-poured lattes, espresso classics, soothing tea selections, and sweet desserts served fresh all day.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-icon">💻</span>
+          <h3>Work &amp; Study Friendly</h3>
+          <p>A calm, cozy atmosphere loved by university students, solo diners, and remote laptop workers.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-icon">🏮</span>
+          <h3>Outdoor Canopy &amp; Indoor</h3>
+          <p>Choose between warm wooden indoor tables with mandala art or breezy bamboo canopy seating.</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-icon">🥂</span>
+          <h3>Quick Bites &amp; Evening Drinks</h3>
+          <p>Hearty Nepali platters, momos, burgers, and a full evening selection of beer, wine, and cocktails.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Cafe Hut Menu</span>
+        <h2>Freshly Prepared to Order</h2>
+        <p>Tap any category below or click <strong>Order</strong> next to a dish to send your order straight to our WhatsApp.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" onclick="filterMenu('all', this)">All Items</button>
+        <button class="tab-btn" onclick="filterMenu('special', this)">Special Platters</button>
+        <button class="tab-btn" onclick="filterMenu('main', this)">Mains &amp; Khaja</button>
+        <button class="tab-btn" onclick="filterMenu('momo', this)">Mo:Mo</button>
+        <button class="tab-btn" onclick="filterMenu('snacks', this)">Sides &amp; Crispy</button>
+        <button class="tab-btn" onclick="filterMenu('noodles', this)">Noodles, Rice &amp; Burgers</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Special Menu -->
+        <div class="menu-item" data-cat="special">
+          <div class="menu-item-info">
+            <h4>Hut Special Platter</h4>
+            <p>Crispy chicken, hot wings, momo dumplings, fry sausages, stir-fried noodles, waiwai sadeko, fries &amp; papad with hot sauce and mayo.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 790</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Hut%20Special%20Platter%20(Rs.%20790).">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="special">
+          <div class="menu-item-info">
+            <h4>Momo Platter (15 Pcs)</h4>
+            <p>Assorted 15-piece platter featuring Steam, Fried, Kothey, Chilly, and Sadeko momos.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 400</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Momo%20Platter%20(Rs.%20400).">Order</a>
+          </div>
+        </div>
+
+        <!-- Main Menu -->
+        <div class="menu-item" data-cat="main">
+          <div class="menu-item-info">
+            <h4>Keema Noodles</h4>
+            <p>Flat noodles topped with spiced chicken/buff mince, soy glaze, special Szechuan pepper sauce &amp; pak choi.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 220</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Keema%20Noodles%20(Rs.%20220).">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="main">
+          <div class="menu-item-info">
+            <h4>Khaja Set (Veg / Buff / Chicken)</h4>
+            <p>Beaten rice, paneer or chicken/buff curry, Nepali peanut salad, bhatmas sadeko, poached egg, aaloo jeera, pickle, bhujiya &amp; papad.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 270 / 300</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20a%20Khaja%20Set.">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="main">
+          <div class="menu-item-info">
+            <h4>Wrap / Kati Roll (Buff / Chicken)</h4>
+            <p>Well-seasoned meat rolled with egg, crunchy veggies, and house spices.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 250</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Wrap%20Kati%20Roll%20(Rs.%20250).">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="main">
+          <div class="menu-item-info">
+            <h4>Sukuti &amp; Chauchau Sadeko</h4>
+            <p>Mitho smoked buff sukuti tossed with crunchy wai-wai sadeko, herbs, and fresh lime.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 320</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Sukuti%20and%20Chauchau%20Sadeko%20(Rs.%20320).">Order</a>
+          </div>
+        </div>
+
+        <!-- Mo:Mo -->
+        <div class="menu-item" data-cat="momo">
+          <div class="menu-item-info">
+            <h4>Steam Mo:Mo</h4>
+            <p>Juicy handmade dumplings served steaming hot with house tomato-sesame achar.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 160</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Steam%20Momo%20(Rs.%20160).">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="momo">
+          <div class="menu-item-info">
+            <h4>Fried / Kothey Mo:Mo</h4>
+            <p>Golden crispy fried momos (Rs. 190) or pan-seared half-crispy Kothey momos (Rs. 200).</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 190 / 200</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Fried%20or%20Kothey%20Momo.">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="momo">
+          <div class="menu-item-info">
+            <h4>Jhol / Soup &amp; Chilly Mo:Mo</h4>
+            <p>Rich spiced jhol momo (Rs. 240) or wok-tossed spicy Chilly momo with peppers (Rs. 270).</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 240 / 270</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Jhol%20or%20Chilly%20Momo.">Order</a>
+          </div>
+        </div>
+
+        <!-- Snacks & Crispy -->
+        <div class="menu-item" data-cat="snacks">
+          <div class="menu-item-info">
+            <h4>Crispy Chicken &amp; Hot Wings</h4>
+            <p>Crunchy golden Crispy Chicken (Rs. 290), spicy Hot Wings (Rs. 340), or Dragon Chicken (Rs. 350).</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 290 – 350</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Crispy%20Chicken%20or%20Wings.">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="snacks">
+          <div class="menu-item-info">
+            <h4>Grilled Wings with Saute Veg</h4>
+            <p>Smoky flame-grilled chicken wings served alongside butter-sauteed seasonal vegetables.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 450</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Grilled%20Wings%20with%20Saute%20Veg%20(Rs.%20450).">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="snacks">
+          <div class="menu-item-info">
+            <h4>Corn Dog, Fries &amp; Quick Bites</h4>
+            <p>Corn Dog plate (Rs. 250), Hut Special Fries (Rs. 190), French Fries (Rs. 150), Chauchau Sadeko (Rs. 120), Sausage/pc (Rs. 70).</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 70 – 250</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20snacks%20from%20the%20menu.">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="snacks">
+          <div class="menu-item-info">
+            <h4>Chicken / Buff Sadeko &amp; Smoked Sukuti</h4>
+            <p>Chicken/Buff Sadeko (Rs. 280), Smoked Buff Sukuti (Rs. 200), or Chilly Chicken/Buff (Rs. 280).</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 200 – 280</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Sadeko%20or%20Sukuti.">Order</a>
+          </div>
+        </div>
+
+        <!-- Noodles, Rice & Burgers -->
+        <div class="menu-item" data-cat="noodles">
+          <div class="menu-item-info">
+            <h4>Shin Ramen (Sausage / Egg)</h4>
+            <p>Rich Korean-style spicy noodle bowl topped with sausage and egg.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 380</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Shin%20Ramen%20(Rs.%20380).">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="noodles">
+          <div class="menu-item-info">
+            <h4>Burgers (Veg / Chicken / Hut Special)</h4>
+            <p>Loaded toasted brioche burgers with house sauces and fresh toppings.</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 190 / 230 / 340</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20a%20Burger.">Order</a>
+          </div>
+        </div>
+
+        <div class="menu-item" data-cat="noodles">
+          <div class="menu-item-info">
+            <h4>Thukpa &amp; Fried Rice (Veg / Buff / Chi / Mixed)</h4>
+            <p>Comforting Himalayan Thukpa (Rs. 190/260/300) or wok-fried rice (Rs. 190/280/320) and stir-fried Noodles (Rs. 170/200/250).</p>
+          </div>
+          <div class="menu-price-col">
+            <span class="price-tag">Rs. 170 – 320</span>
+            <a class="order-mini-btn" target="_blank" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20would%20like%20to%20order%20Thukpa%2C%20Fried%20Rice%2C%20or%20Noodles.">Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Inside Cafe Hut</span>
+        <h2>Cozy Corners &amp; Signature Plates</h2>
+        <p>A glimpse into our warm wood interiors, evening fairy-light canopy, latte art, and signature Keema Noodles.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="keema-noodles.jpg" alt="Signature Keema Noodles" onerror="this.src='https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80'" />
+          <div class="gallery-label">Signature Keema Noodles &amp; Chili Sauce</div>
+        </div>
+        <div class="gallery-card">
+          <img src="latte-art.jpg" alt="Fresh Latte Art at Cafe Hut" onerror="this.src='https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80'" />
+          <div class="gallery-label">Handcrafted Latte Art</div>
+        </div>
+        <div class="gallery-card">
+          <img src="canopy-seating.jpg" alt="Outdoor Canopy Seating" onerror="this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80'" />
+          <div class="gallery-label">Evening Bamboo &amp; Fairy-Light Canopy</div>
+        </div>
+        <div class="gallery-card">
+          <img src="crispy-platter.jpg" alt="Crispy Chicken Drizzle Platter" onerror="this.src='https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=800&q=80'" />
+          <div class="gallery-label">Crispy Chicken with House Mayo &amp; Hot Sauce</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit & Reservation -->
+  <section id="visit">
+    <div class="container">
+      <div class="visit-grid">
+        <div>
+          <span class="eyebrow" style="color:var(--amber); font-weight:700; font-size:0.78rem; letter-spacing:1.5px; text-transform:uppercase;">Visit Us in Bharatpur</span>
+          <h2 style="font-size:2rem; margin:0.4rem 0 0.8rem;">Find Cafe Hut</h2>
+          <p style="color:var(--cream-soft); font-size:0.94rem;">
+            Tucked along Gharelu Tole near Mini Ring Road in Bharatpur, with free parking right outside.
+          </p>
+
+          <ul class="info-list">
+            <li>
+              <span>📍</span>
+              <div>
+                <strong>Address</strong>
+                Gharelu Tole, Bharatpur 44207, Bagmati Province, Nepal
+              </div>
+            </li>
+            <li>
+              <span>📞</span>
+              <div>
+                <strong>Phone &amp; WhatsApp</strong>
+                <a href="tel:+9779849865549" style="color:var(--amber);">+977 984-9865549</a>
+              </div>
+            </li>
+            <li>
+              <span>💳</span>
+              <div>
+                <strong>Payments Accepted</strong>
+                Cash, NFC Mobile / QR Payments &amp; Credit Cards
+              </div>
+            </li>
+          </ul>
+
+          <div class="amenity-pills">
+            <span>✓ Outdoor Seating</span>
+            <span>✓ Dine-in &amp; Takeaway</span>
+            <span>✓ Accepts Reservations</span>
+            <span>✓ Free Parking Lot</span>
+            <span>✓ Good for Kids</span>
+            <span>✓ Laptop Friendly</span>
+          </div>
+        </div>
+
+        <div class="reservation-box">
+          <h3>Reserve a Table via WhatsApp</h3>
+          <p>Fill in your details below and tap the button to send an instant booking message to Cafe Hut.</p>
+          <form onsubmit="sendBooking(event)">
+            <div class="form-group">
+              <label for="guestName">Your Name</label>
+              <input type="text" id="guestName" placeholder="e.g., Abhimanyu" required />
+            </div>
+            <div class="form-group">
+              <label for="guestCount">Number of Guests</label>
+              <select id="guestCount">
+                <option value="1 Person (Solo / Laptop)">1 Person (Solo / Laptop)</option>
+                <option value="2 People" selected>2 People</option>
+                <option value="3–5 People (Small Group)">3–5 People (Small Group)</option>
+                <option value="6+ People (Group Hangout)">6+ People (Group Hangout)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="seatingPref">Seating Preference &amp; Time</label>
+              <input type="text" id="seatingPref" placeholder="e.g., Outdoor canopy at 5:30 PM" required />
+            </div>
+            <button type="submit" class="btn-whatsapp-full">Send Booking on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="floating-wa" href="https://wa.me/9779849865549?text=Namaste%20Cafe%20Hut!%20I%20visited%20your%20website%20and%20have%20a%20question." target="_blank">
+    💬 WhatsApp Cafe Hut
+  </a>
+
+  <footer>
+    <p>© 2026 Cafe Hut — Cafe &amp; Restaurant • Gharelu Tole, Bharatpur 44207, Nepal</p>
+  </footer>
+
+  <script>
+    function filterMenu(category, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.menu-item').forEach(item => {
+        if (category === 'all' || item.dataset.cat === category) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    function sendBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('guestName').value.trim();
+      const guests = document.getElementById('guestCount').value;
+      const pref = document.getElementById('seatingPref').value.trim();
+      const message = `Namaste Cafe Hut! I would like to reserve a table.%0A• Name: ${encodeURIComponent(name)}%0A• Guests: ${encodeURIComponent(guests)}%0A• Preference/Time: ${encodeURIComponent(pref)}`;
+      window.open(`https://wa.me/9779849865549?text=${message}`, '_blank');
+    }
+  </script>
+</body>
+</html>
+
+
+
+
